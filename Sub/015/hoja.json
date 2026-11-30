@@ -30,6 +30,38 @@
       "card": 0,
       "phrase": "Maid de Jokumeda",
       "group": "Jokumeda"
+    },
+    {
+      "id": "Hailey k20",
+      "rank": "Staff Comunidad",
+      "banner": 1,
+      "card": 0,
+      "phrase": "Staff de Jokumeda",
+      "group": "Jokumeda"
+    },
+    {
+      "id": "eiver",
+      "rank": "Staff Comunidad",
+      "banner": 1,
+      "card": 0,
+      "phrase": "Staff de Jokumeda",
+      "group": "Jokumeda"
+    },
+    {
+      "id": "ItsKimera愛ツ",
+      "rank": "Staff Comunidad",
+      "banner": 1,
+      "card": 0,
+      "phrase": "Staff de Jokumeda",
+      "group": "Jokumeda"
+    },
+    {
+      "id": "JON GRN",
+      "rank": "Staff Comunidad",
+      "banner": 1,
+      "card": 0,
+      "phrase": "Staff de Jokumeda",
+      "group": "Jokumeda"
     }
   ]
 }
