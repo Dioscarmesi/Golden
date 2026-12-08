@@ -192,7 +192,6 @@
     { "nombre": "Neuronas AFK", "desc": "Comunidad partner de Golden", "desc_en": "Golden partner community", "id": "grp_7bee6efe-3e50-4c2a-9aad-0d57fb253052" },
     { "nombre": "YingAndZing", "desc": "Comunidad partner de Golden", "desc_en": "Golden partner community", "id": "grp_6defec52-a510-473a-9daf-470c00554ae5" },
     { "nombre": "Cartel de las Doncellas", "desc": "Comunidad partner de Golden", "desc_en": "Golden partner community", "id": "grp_55d0c3b7-8f6f-4a83-bba0-fb7ff1ecdb65" },
-    { "nombre": "R Companion", "desc": "Comunidad partner de Golden", "desc_en": "Golden partner community", "id": "grp_4f24b291-4964-4807-8c58-9ddcd33a627a" },
     { "nombre": "JOKUMEDA 宙", "desc": "Comunidad partner de Golden", "desc_en": "Golden partner community", "id": "grp_971529d4-555d-4c6d-84e2-05e91c0b4f50" }
   ]
 }
