@@ -8,11 +8,11 @@ En `roles.json`, `banner` 2000+N = `coronas/N.png` (PC 1024²) · `coronas_quest
 | 2002 | 2 | The Kings Club · Jefe de dancer |
 | 2003 | 3 | The Kings Club · Dancer |
 | 2004 | 4 | ELIXIR |
-| 2005 | 5 | Los Funables |
-| 2006 | 6 | Los Funables · Dancer |
+| 2005 | 5 | Los Funables (RETIRADO 2026-12-07) |
+| 2006 | 6 | Los Funables · Dancer (RETIRADO 2026-12-07) |
 | 2007 | 7 | Neuronas AFK |
 | 2008 | 8 | YING&ZING |
-| 2009 | 9 | Black Diamond |
+| 2009 | 9 | Black Diamond (RETIRADO 2026-12-07) |
 | 2010 | 10 | Cartel de las Doncellas |
 | 2011 | 11 | Cartel de las Doncellas · Maid |
 | 2012 | 12 | Cartel de las Doncellas · Bartender |
