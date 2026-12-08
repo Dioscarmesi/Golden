@@ -2,9 +2,64 @@
   "comunidad": "YING&ZING",
   "tema": "morado",
   "cards": "golden",
-  "coronas": 1,
+  "coronas": 5,
   "anuncios": 0,
   "cartel": true,
-  "_leeme": "Hoja Partner de YING&ZING (Sub/006). coronas: 1 YING&ZING (falta la lista de usuarios en el Drive). Sin cards ni anuncios propios. id = nombre visible EXACTO de VRChat (copiado de la lista del Drive; 'usr' para verificarlo).",
-  "users": []
+  "_leeme": "Hoja Partner de YING&ZING (Sub/006). coronas: 1 Logo YZ, 2 Owner, 3 VIP (sin uso), 4 Manager Dancer, 5 Staff. Sin cards ni anuncios propios. id = displayName verificado en la API de VRChat 2026-12-07.",
+  "users": [
+    {
+      "id": "ElPapuPapuVR",
+      "rank": "Owner Comunidad",
+      "banner": 2,
+      "card": 0,
+      "phrase": "Owner de YING&ZING",
+      "group": "YING&ZING",
+      "usr": "usr_463e6a2d-d199-45c8-a429-82032ebffe61"
+    },
+    {
+      "id": "RonigK9",
+      "rank": "Owner Comunidad",
+      "banner": 2,
+      "card": 0,
+      "phrase": "Owner de YING&ZING",
+      "group": "YING&ZING",
+      "usr": "usr_9305e7d9-db50-4542-8d68-c3f3fce8e11e"
+    },
+    {
+      "id": "MyMiko",
+      "rank": "Staff Comunidad",
+      "banner": 5,
+      "card": 0,
+      "phrase": "Staff de YING&ZING",
+      "group": "YING&ZING",
+      "usr": "usr_a6b356f1-2e99-4c15-9034-177d7a523117"
+    },
+    {
+      "id": "Poopluser192",
+      "rank": "Staff Comunidad",
+      "banner": 5,
+      "card": 0,
+      "phrase": "Staff de YING&ZING",
+      "group": "YING&ZING",
+      "usr": "usr_e5a55a00-8671-49c2-bc1f-79fb41984050"
+    },
+    {
+      "id": "DΞAD",
+      "rank": "Staff Comunidad",
+      "banner": 5,
+      "card": 0,
+      "phrase": "Staff de YING&ZING",
+      "group": "YING&ZING",
+      "usr": "usr_cfe95bf3-ee34-4585-8428-70dda3b228fc"
+    },
+    {
+      "id": "Osvaldofrk08",
+      "rank": "Dancer",
+      "banner": 4,
+      "card": 0,
+      "phrase": "Manager Dancer de YING&ZING",
+      "group": "YING&ZING",
+      "usr": "usr_f84fe848-de92-4fc1-ac36-25bf5a1f1802"
+    }
+  ]
 }

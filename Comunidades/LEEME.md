@@ -28,6 +28,10 @@ En `roles.json`, `banner` 2000+N = `coronas/N.png` (PC 1024²) · `coronas_quest
 | 2022 | 22 | Wichito Team · Staff |
 | 2023 | 23 | Be Mine · Host |
 | 2024 | 24 | Jokumeda · Logo (Owner) |
+| 2025 | 25 | YING&ZING · Owner |
+| 2026 | 26 | YING&ZING · VIP |
+| 2027 | 27 | YING&ZING · Manager Dancer |
+| 2028 | 28 | YING&ZING · Staff |
 
 ## Cartel de Golden
 
