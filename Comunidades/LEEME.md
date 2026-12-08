@@ -13,9 +13,9 @@ En `roles.json`, `banner` 2000+N = `coronas/N.png` (PC 1024²) · `coronas_quest
 | 2007 | 7 | Neuronas AFK |
 | 2008 | 8 | YING&ZING |
 | 2009 | 9 | Black Diamond (RETIRADO 2026-12-07) |
-| 2010 | 10 | Cartel de las Doncellas |
-| 2011 | 11 | Cartel de las Doncellas · Maid |
-| 2012 | 12 | Cartel de las Doncellas · Bartender |
+| 2010 | 10 | Cartel de las Doncellas (RETIRADO 2026-12-07) |
+| 2011 | 11 | Cartel de las Doncellas · Maid (RETIRADO 2026-12-07) |
+| 2012 | 12 | Cartel de las Doncellas · Bartender (RETIRADO 2026-12-07) |
 | 2013 | 13 | Cinerosa |
 | 2014 | 14 | Bunny Elite |
 | 2015 | 15 | Fantasy Talents |
