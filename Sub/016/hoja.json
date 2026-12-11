@@ -1,0 +1,127 @@
+{
+  "comunidad": "BlackRose",
+  "cards": "golden",
+  "coronas": 4,
+  "anuncios": 0,
+  "cartel": true,
+  "tema": "default",
+  "_leeme": "Hoja Partner de BlackRose (Sub/016). coronas: 1 Logo (Seguridad), 2 Fundador, 3 Bartender, 4 Cantante. cartel = logo redondo. Bartender = rank Maid; Cantante = VIP. id = texto del enlace de Carmesi, SIN verificar en VRChat (2026-12-11).",
+  "users": [
+    {
+      "id": "D 3 M 1 TV_VR",
+      "rank": "Owner Comunidad",
+      "banner": 2,
+      "card": 0,
+      "phrase": "Fundador de BlackRose",
+      "group": "BlackRose",
+      "usr": "usr_98349415-4a78-4d17-bf49-0bcba6bb6ca3"
+    },
+    {
+      "id": "Kiyole Zafiro",
+      "rank": "Owner Comunidad",
+      "banner": 2,
+      "card": 0,
+      "phrase": "Fundador de BlackRose",
+      "group": "BlackRose",
+      "usr": "usr_9aa48cf6-d87d-4eed-b054-1aaff131178f"
+    },
+    {
+      "id": "Ciel554_Vr",
+      "rank": "Owner Comunidad",
+      "banner": 2,
+      "card": 0,
+      "phrase": "Fundador de BlackRose",
+      "group": "BlackRose",
+      "usr": "usr_83eac380-53fc-4c71-a360-e74adfacadfc"
+    },
+    {
+      "id": "Teto1284",
+      "rank": "Staff Comunidad",
+      "banner": 1,
+      "card": 0,
+      "phrase": "Seguridad de BlackRose",
+      "group": "BlackRose"
+    },
+    {
+      "id": "Cry_764",
+      "rank": "Staff Comunidad",
+      "banner": 1,
+      "card": 0,
+      "phrase": "Seguridad de BlackRose",
+      "group": "BlackRose",
+      "usr": "usr_d984117a-8466-4eb6-ac67-a701c069dda0"
+    },
+    {
+      "id": "˚ʚɞ˚ Rose ˚ʚɞ˚",
+      "rank": "Staff Comunidad",
+      "banner": 1,
+      "card": 0,
+      "phrase": "Seguridad de BlackRose",
+      "group": "BlackRose",
+      "usr": "usr_d7bd12f3-42b3-46d6-ae7e-4f33b080d9d6"
+    },
+    {
+      "id": "Lola_Vr",
+      "rank": "Maid",
+      "banner": 3,
+      "card": 0,
+      "phrase": "Bartender de BlackRose",
+      "group": "BlackRose",
+      "usr": "usr_9a982150-9374-491a-8f49-0d40934e38f8"
+    },
+    {
+      "id": "༺FedeNekoSagi༻",
+      "rank": "Maid",
+      "banner": 3,
+      "card": 0,
+      "phrase": "Bartender de BlackRose",
+      "group": "BlackRose",
+      "usr": "usr_a680ad12-8ea9-463f-9477-9433907e28bc"
+    },
+    {
+      "id": "ヂヱヘMattuヂヱヘ",
+      "rank": "Maid",
+      "banner": 3,
+      "card": 0,
+      "phrase": "Bartender de BlackRose",
+      "group": "BlackRose",
+      "usr": "usr_04cccc45-e3f7-425d-8c37-2c84d30c1aa0"
+    },
+    {
+      "id": "Litaos_Mori",
+      "rank": "Maid",
+      "banner": 3,
+      "card": 0,
+      "phrase": "Bartender de BlackRose",
+      "group": "BlackRose",
+      "usr": "usr_32a13713-49cd-4c94-bd4e-d9e3f01bf305"
+    },
+    {
+      "id": "٠Hapucsita٠",
+      "rank": "Maid",
+      "banner": 3,
+      "card": 0,
+      "phrase": "Bartender de BlackRose",
+      "group": "BlackRose",
+      "usr": "usr_a8224ade-5efd-4aeb-bea3-e1e53efb61bd"
+    },
+    {
+      "id": "Pau ˸3",
+      "rank": "Maid",
+      "banner": 3,
+      "card": 0,
+      "phrase": "Bartender de BlackRose",
+      "group": "BlackRose",
+      "usr": "usr_141a8ccb-c23e-45d5-9144-0fe6bd677d14"
+    },
+    {
+      "id": "Kateee023",
+      "rank": "VIP",
+      "banner": 4,
+      "card": 0,
+      "phrase": "Cantante de BlackRose",
+      "group": "BlackRose",
+      "usr": "usr_db7aa307-8380-48e6-a280-343c1b5dc4b2"
+    }
+  ]
+}
