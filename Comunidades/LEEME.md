@@ -32,7 +32,7 @@ En `roles.json`, `banner` 2000+N = `coronas/N.png` (PC 1024²) · `coronas_quest
 | 2026 | 26 | YING&ZING · VIP |
 | 2027 | 27 | YING&ZING · Manager Dancer |
 | 2028 | 28 | YING&ZING · Staff |
-| 2029 | 29 | BlackRose · Logo (Seguridad) |
+| 2029 | 29 | BlackRose · Seguridad |
 | 2030 | 30 | BlackRose · Fundador |
 | 2031 | 31 | BlackRose · Bartender |
 | 2032 | 32 | BlackRose · Cantante |
