@@ -1,17 +1,17 @@
 {
   "comunidad": "YING&ZING",
   "tema": "morado",
-  "cards": "golden",
+  "cards": "juntas",
   "coronas": 5,
   "anuncios": 0,
   "cartel": true,
-  "_leeme": "Hoja Partner de YING&ZING (Sub/006). coronas: 1 Logo YZ, 2 Owner, 3 VIP (sin uso), 4 Manager Dancer, 5 Staff. Sin cards ni anuncios propios. id = displayName verificado en la API de VRChat 2026-12-07.",
+  "_leeme": "Hoja Partner de YING&ZING (Sub/006). coronas: 1 Logo YZ, 2 Owner, 3 VIP, 4 Manager Dancer, 5 Staff. cards: \"juntas\" = 5 cards del club (1 ElPapuPapuVR, 2 RonigK9, 3 Poopluser192, 4 DΞAD, 5 Osvaldofrk08; cards_pc 2048² / cards_quest 1024², 8x4) sumadas a las de Golden. Sin anuncios propios. El Kyu (VIP) añadido 2026-12-14 sin verificar. id = displayName verificado en la API de VRChat 2026-12-07.",
   "users": [
     {
       "id": "ElPapuPapuVR",
       "rank": "Owner Comunidad",
       "banner": 2,
-      "card": 0,
+      "card": 1,
       "phrase": "Owner de YING&ZING",
       "group": "YING&ZING",
       "usr": "usr_463e6a2d-d199-45c8-a429-82032ebffe61"
@@ -20,7 +20,7 @@
       "id": "RonigK9",
       "rank": "Owner Comunidad",
       "banner": 2,
-      "card": 0,
+      "card": 2,
       "phrase": "Owner de YING&ZING",
       "group": "YING&ZING",
       "usr": "usr_9305e7d9-db50-4542-8d68-c3f3fce8e11e"
@@ -38,7 +38,7 @@
       "id": "Poopluser192",
       "rank": "Staff Comunidad",
       "banner": 5,
-      "card": 0,
+      "card": 3,
       "phrase": "Staff de YING&ZING",
       "group": "YING&ZING",
       "usr": "usr_e5a55a00-8671-49c2-bc1f-79fb41984050"
@@ -47,7 +47,7 @@
       "id": "DΞAD",
       "rank": "Staff Comunidad",
       "banner": 5,
-      "card": 0,
+      "card": 4,
       "phrase": "Staff de YING&ZING",
       "group": "YING&ZING",
       "usr": "usr_cfe95bf3-ee34-4585-8428-70dda3b228fc"
@@ -56,10 +56,19 @@
       "id": "Osvaldofrk08",
       "rank": "Dancer",
       "banner": 4,
-      "card": 0,
+      "card": 5,
       "phrase": "Manager Dancer de YING&ZING",
       "group": "YING&ZING",
       "usr": "usr_f84fe848-de92-4fc1-ac36-25bf5a1f1802"
+    },
+    {
+      "id": "El Kyu",
+      "rank": "VIP",
+      "banner": 3,
+      "card": 0,
+      "phrase": "VIP de YING&ZING",
+      "group": "YING&ZING",
+      "usr": "usr_67ec5f81-8dbf-4719-bc8b-d769c6b3a430"
     }
   ]
 }
