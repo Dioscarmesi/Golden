@@ -160,7 +160,17 @@
     { "id": "El Kyu", "rank": "Partner", "banner": 2026 },
     { "id": "RaidenCarpio27", "rank": "Staff", "banner": 0 },
     { "id": "Rinari․Mx", "rank": "Staff", "banner": 1005, "card": 13 },
-    { "id": "FluffyBabe", "rank": "VIP", "banner": 1006, "card": 10 }
+    { "id": "FluffyBabe", "rank": "VIP", "banner": 1006, "card": 10 },
+    { "id": "O Seu Antenor", "rank": "Partner", "banner": 0 },
+    { "id": "Blaiker", "rank": "Maid", "banner": 0 },
+    { "id": "picklecat666", "rank": "Maid", "banner": 0 },
+    { "id": "gatitoxd90", "rank": "Maid", "banner": 0 },
+    { "id": "GUYA76", "rank": "Maid", "banner": 0 },
+    { "id": "ღLionღ", "rank": "Maid", "banner": 0 },
+    { "id": "Ｋ Ａ Ｓ ღ", "rank": "Maid", "banner": 0 },
+    { "id": "mavex14", "rank": "Maid", "banner": 0 },
+    { "id": "Sayuri-", "rank": "Maid", "banner": 0 },
+    { "id": "Fran_mdr", "rank": "Maid", "banner": 0 }
   ],
   "ads": [
     { "cell": 1, "phrase": "Maid Café · Atención con estilo" },

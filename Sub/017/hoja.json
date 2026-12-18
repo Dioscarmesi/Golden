@@ -1,0 +1,101 @@
+{
+  "comunidad": "MOON PALACE",
+  "cards": "golden",
+  "coronas": 0,
+  "anuncios": 0,
+  "cartel": false,
+  "tema": "default",
+  "_leeme": "Hoja Partner de MOON PALACE (Sub/017). Sin coronas ni cartel aún (banner 0). O Seu Antenor = Owner Comunidad; el resto Maid. id = texto del enlace de Carmesi, SIN verificar en VRChat (2026-12-18).",
+  "users": [
+    {
+      "id": "O Seu Antenor",
+      "rank": "Owner Comunidad",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Owner de MOON PALACE",
+      "group": "MOON PALACE",
+      "usr": "usr_0e03420a-dd36-45f7-9488-a785d67ad159"
+    },
+    {
+      "id": "Blaiker",
+      "rank": "Maid",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Maid de MOON PALACE",
+      "group": "MOON PALACE",
+      "usr": "usr_9d6d1aec-c04d-4efd-8072-d6a02bda4f08"
+    },
+    {
+      "id": "picklecat666",
+      "rank": "Maid",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Maid de MOON PALACE",
+      "group": "MOON PALACE",
+      "usr": "usr_98ad9e8a-8027-4d0b-87b5-8bebf63eef28"
+    },
+    {
+      "id": "gatitoxd90",
+      "rank": "Maid",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Maid de MOON PALACE",
+      "group": "MOON PALACE",
+      "usr": "usr_9886c644-6e68-4e6e-91a0-b60663242452"
+    },
+    {
+      "id": "GUYA76",
+      "rank": "Maid",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Maid de MOON PALACE",
+      "group": "MOON PALACE",
+      "usr": "usr_9f77e0a4-7b60-45e2-9d33-04064649c200"
+    },
+    {
+      "id": "ღLionღ",
+      "rank": "Maid",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Maid de MOON PALACE",
+      "group": "MOON PALACE",
+      "usr": "usr_7f8eab02-61ae-43e5-bcbf-92be789aa930"
+    },
+    {
+      "id": "Ｋ Ａ Ｓ ღ",
+      "rank": "Maid",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Maid de MOON PALACE",
+      "group": "MOON PALACE",
+      "usr": "usr_4d31c278-180e-4912-a2e0-9fa20441c281"
+    },
+    {
+      "id": "mavex14",
+      "rank": "Maid",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Maid de MOON PALACE",
+      "group": "MOON PALACE",
+      "usr": "usr_2f29bfad-3792-4212-ae06-61fae258380c"
+    },
+    {
+      "id": "Sayuri-",
+      "rank": "Maid",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Maid de MOON PALACE",
+      "group": "MOON PALACE",
+      "usr": "usr_35ee70f6-be2e-4cff-b672-242329b0777d"
+    },
+    {
+      "id": "Fran_mdr",
+      "rank": "Maid",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Maid de MOON PALACE",
+      "group": "MOON PALACE",
+      "usr": "usr_b2eff699-a80e-4094-94b2-1196995f8b53"
+    }
+  ]
+}
