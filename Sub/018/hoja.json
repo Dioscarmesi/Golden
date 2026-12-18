@@ -1,0 +1,119 @@
+{
+  "comunidad": "ChappyVT",
+  "cards": "golden",
+  "coronas": 0,
+  "anuncios": 0,
+  "cartel": false,
+  "tema": "default",
+  "_leeme": "Hoja Partner de ChappyVT (Sub/018). Sin coronas ni cartel aún (banner 0). 4 Staff Comunidad + 8 VIP; en roles.json de Golden todos VIP. id = texto del enlace de Carmesi, SIN verificar en VRChat (2026-12-18).",
+  "users": [
+    {
+      "id": "Dinoska",
+      "rank": "Staff Comunidad",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Staff de ChappyVT",
+      "group": "ChappyVT",
+      "usr": "usr_fcbbda11-9d20-4dfd-9ef9-540a6bfb064e"
+    },
+    {
+      "id": "Zerøfx_00",
+      "rank": "Staff Comunidad",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Staff de ChappyVT",
+      "group": "ChappyVT",
+      "usr": "usr_691d754a-8c9f-46cc-8fd6-51edfa675b49"
+    },
+    {
+      "id": "AlyssRusherVR",
+      "rank": "Staff Comunidad",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Staff de ChappyVT",
+      "group": "ChappyVT",
+      "usr": "usr_6ac54b56-5671-4890-b9d4-13612040eb46"
+    },
+    {
+      "id": "Edgargomez1721",
+      "rank": "Staff Comunidad",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Staff de ChappyVT",
+      "group": "ChappyVT",
+      "usr": "usr_a851c45b-492f-4d69-942d-a3b3e2ed64b5"
+    },
+    {
+      "id": "papa_kawaiiVT",
+      "rank": "VIP",
+      "banner": 0,
+      "card": 0,
+      "phrase": "VIP de ChappyVT",
+      "group": "ChappyVT",
+      "usr": "usr_2ae339c9-e800-4874-9253-10e4901dc42f"
+    },
+    {
+      "id": "Anthony_vtb",
+      "rank": "VIP",
+      "banner": 0,
+      "card": 0,
+      "phrase": "VIP de ChappyVT",
+      "group": "ChappyVT",
+      "usr": "usr_bcfa9ae0-9abf-41f1-9505-6482902c541f"
+    },
+    {
+      "id": "TOSTYGOMEZ4314",
+      "rank": "VIP",
+      "banner": 0,
+      "card": 0,
+      "phrase": "VIP de ChappyVT",
+      "group": "ChappyVT",
+      "usr": "usr_c46a6da4-bda6-40a0-b247-e45fab833588"
+    },
+    {
+      "id": "Demi-chan",
+      "rank": "VIP",
+      "banner": 0,
+      "card": 0,
+      "phrase": "VIP de ChappyVT",
+      "group": "ChappyVT",
+      "usr": "usr_b2c5f53b-02d0-4c53-8115-e5761d7bddfe"
+    },
+    {
+      "id": "Koulvt",
+      "rank": "VIP",
+      "banner": 0,
+      "card": 0,
+      "phrase": "VIP de ChappyVT",
+      "group": "ChappyVT",
+      "usr": "usr_8326e7b8-ccb8-47f8-ab6b-40477ce03649"
+    },
+    {
+      "id": "Ruby",
+      "rank": "VIP",
+      "banner": 0,
+      "card": 0,
+      "phrase": "VIP de ChappyVT",
+      "group": "ChappyVT",
+      "usr": "usr_f51b48e8-0829-43f1-a8f4-7cceeccf0958"
+    },
+    {
+      "id": "୧ღRedwitch_vtღ୨",
+      "rank": "VIP",
+      "banner": 0,
+      "card": 0,
+      "phrase": "VIP de ChappyVT",
+      "group": "ChappyVT",
+      "usr": "usr_ee8f3ed8-e665-4b0e-8b47-2d20a75fa98a"
+    },
+    {
+      "id": "Rosa Cute",
+      "rank": "VIP",
+      "banner": 0,
+      "card": 0,
+      "phrase": "VIP de ChappyVT",
+      "group": "ChappyVT",
+      "usr": "usr_9c43dcc2-a3f6-4b35-bba8-71b4f6b1805a"
+    }
+  ]
+}
