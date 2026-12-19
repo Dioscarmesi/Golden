@@ -1,0 +1,20 @@
+{
+  "comunidad": "Alkaelicos Etilicos",
+  "cards": "golden",
+  "coronas": 0,
+  "anuncios": 0,
+  "cartel": false,
+  "tema": "default",
+  "_leeme": "Hoja Partner de Alkaelicos Etilicos (Sub/019). Sin coronas ni cartel aún (banner 0). Kaelh = Owner Comunidad. id = texto del enlace de Carmesi, SIN verificar en VRChat (2026-12-18).",
+  "users": [
+    {
+      "id": "Kaelh",
+      "rank": "Owner Comunidad",
+      "banner": 0,
+      "card": 0,
+      "phrase": "Owner de Alkaelicos Etilicos",
+      "group": "Alkaelicos Etilicos",
+      "usr": "usr_3bd2f27e-8578-4cd9-87f9-e8ebd4f14ffe"
+    }
+  ]
+}
