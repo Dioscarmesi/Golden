@@ -200,7 +200,11 @@
     { "cell": 8, "phrase": "Únete al equipo · Sé Maid" }
   ],
   "adsSetup": {
-    "hold": 15,
+    "hold": 300,
+    "cache": false,
+    "vipAtlas": 2,
+    "vipVivos": 2,
+    "vipSegundos": 60,
     "transition": 1.5,
     "mode": "alternar",
     "gridX": 16,
