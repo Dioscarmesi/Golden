@@ -9,12 +9,12 @@ En `roles.json`, `banner` 2000+N = `coronas/N.png` (PC 1024²) · `coronas_quest
 | 2003 | 3 | The Kings Club · Dancer |
 | 2004 | 4 | ELIXIR |
 | 2005 | 5 | Alkaelicos Etilicos (antes Los Funables, retirado 2026-12-07) |
-| 2006 | 6 | Los Funables · Dancer (RETIRADO 2026-12-07) |
+| 2006 | 6 | ChappyVT · VIP (antes Los Funables · Dancer) |
 | 2007 | 7 | Neuronas AFK |
 | 2008 | 8 | YING&ZING |
-| 2009 | 9 | Black Diamond (RETIRADO 2026-12-07) |
-| 2010 | 10 | Cartel de las Doncellas (RETIRADO 2026-12-07) |
-| 2011 | 11 | Cartel de las Doncellas · Maid (RETIRADO 2026-12-07) |
+| 2009 | 9 | ChappyVT · Staff (antes Black Diamond) |
+| 2010 | 10 | ChappyVT · El Patrón (antes Cartel de las Doncellas) |
+| 2011 | 11 | ChappyVT · MichiMañas (antes Doncellas · Maid) |
 | 2012 | 12 | Cartel de las Doncellas · Bartender (RETIRADO 2026-12-07) |
 | 2013 | 13 | Cinerosa |
 | 2014 | 14 | Bunny Elite |
