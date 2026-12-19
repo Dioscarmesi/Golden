@@ -1,8 +1,23 @@
 {
   "titulo": "Bienvenido a Golden",
   "version": "V1",
-  "actualizado": "2026-10-10",
+  "actualizado": "2026-12-18",
   "categorias": [
+    {
+      "nombre": "Juegos y aulas",
+      "color": "#C9A0FF",
+      "entradas": [
+        { "fecha": "2026-12-18", "texto": "Nuevas aulas en el segundo piso: cuatro salas de juego, cada una con su propio canal de voz." },
+        { "fecha": "2026-12-18", "texto": "En cada aula eliges el juego desde el selector: Póker, Blackjack, UNO o Buckshot Roulette." },
+        { "fecha": "2026-12-18", "texto": "Póker Texas Hold'em: siéntate en un sofá, tus cartas solo las ves tú." },
+        { "fecha": "2026-12-18", "texto": "Blackjack contra la banca: pulsa «Unirse» en la mesa para entrar." },
+        { "fecha": "2026-12-18", "texto": "UNO en mesa con hasta 8 jugadores." },
+        { "fecha": "2026-12-18", "texto": "Buckshot Roulette: duelo por turnos con objetos y fichas." },
+        { "fecha": "2026-12-18", "texto": "BeerPong en el Aula 1, con tres modos de juego." },
+        { "fecha": "2026-12-18", "texto": "Drunken Golden Delux en el centro de la barra del Bar: cliente contra bartender, o contra la CPU si juegas solo." },
+        { "fecha": "2026-12-18", "texto": "Si te sales de una partida tienes 20 segundos para volver antes de perder tu lugar." }
+      ]
+    },
     {
       "nombre": "Estreno",
       "color": "#E8C46A",
@@ -86,6 +101,21 @@
       "titulo": "Welcome to Golden",
       "categorias": [
         {
+          "nombre": "Games and classrooms",
+          "color": "#C9A0FF",
+          "entradas": [
+            { "fecha": "2026-12-18", "texto": "New classrooms on the second floor: four game rooms, each with its own voice channel." },
+            { "fecha": "2026-12-18", "texto": "In each classroom you pick the game from the selector: Poker, Blackjack, UNO or Buckshot Roulette." },
+            { "fecha": "2026-12-18", "texto": "Texas Hold'em Poker: sit on a sofa; only you can see your cards." },
+            { "fecha": "2026-12-18", "texto": "Blackjack against the house: press «Join» at the table to play." },
+            { "fecha": "2026-12-18", "texto": "UNO table for up to 8 players." },
+            { "fecha": "2026-12-18", "texto": "Buckshot Roulette: a turn-based duel with items and chips." },
+            { "fecha": "2026-12-18", "texto": "BeerPong in Classroom 1, with three game modes." },
+            { "fecha": "2026-12-18", "texto": "Drunken Golden Delux at the center of the Bar counter: customer vs bartender, or against the CPU if you play alone." },
+            { "fecha": "2026-12-18", "texto": "If you leave a match you have 20 seconds to come back before losing your seat." }
+          ]
+        },
+        {
           "nombre": "Opening",
           "color": "#E8C46A",
           "entradas": [
@@ -167,6 +197,21 @@
     "jp": {
       "titulo": "Goldenへようこそ",
       "categorias": [
+        {
+          "nombre": "ゲームと教室",
+          "color": "#C9A0FF",
+          "entradas": [
+            { "fecha": "2026-12-18", "texto": "2階に新しい教室：ゲームルームが4つ、それぞれ専用のボイスチャンネル付き。" },
+            { "fecha": "2026-12-18", "texto": "各教室のセレクターでゲームを選べます：ポーカー、ブラックジャック、UNO、バックショット・ルーレット。" },
+            { "fecha": "2026-12-18", "texto": "テキサスホールデム・ポーカー：ソファに座ってね。自分のカードは自分にしか見えません。" },
+            { "fecha": "2026-12-18", "texto": "ディーラーと勝負するブラックジャック：テーブルの「参加」を押して入ろう。" },
+            { "fecha": "2026-12-18", "texto": "最大8人で遊べるUNOテーブル。" },
+            { "fecha": "2026-12-18", "texto": "バックショット・ルーレット：アイテムとチップを使ったターン制の対決。" },
+            { "fecha": "2026-12-18", "texto": "教室1にはビアポン、3つのモードで遊べます。" },
+            { "fecha": "2026-12-18", "texto": "バーのカウンター中央にドランケン・ゴールデン・デラックス：お客さん対バーテンダー、ひとりならCPUと対戦。" },
+            { "fecha": "2026-12-18", "texto": "試合から離れても20秒以内に戻れば席は残ります。" }
+          ]
+        },
         {
           "nombre": "オープン",
           "color": "#E8C46A",
@@ -250,6 +295,21 @@
       "titulo": "Bienvenue à Golden",
       "categorias": [
         {
+          "nombre": "Jeux et salles",
+          "color": "#C9A0FF",
+          "entradas": [
+            { "fecha": "2026-12-18", "texto": "Nouvelles salles au deuxième étage : quatre salles de jeu, chacune avec son propre canal vocal." },
+            { "fecha": "2026-12-18", "texto": "Dans chaque salle, choisis le jeu avec le sélecteur : Poker, Blackjack, UNO ou Buckshot Roulette." },
+            { "fecha": "2026-12-18", "texto": "Poker Texas Hold'em : assieds-toi sur un canapé, toi seul vois tes cartes." },
+            { "fecha": "2026-12-18", "texto": "Blackjack contre la banque : appuie sur « Rejoindre » à la table pour jouer." },
+            { "fecha": "2026-12-18", "texto": "Table de UNO jusqu'à 8 joueurs." },
+            { "fecha": "2026-12-18", "texto": "Buckshot Roulette : un duel au tour par tour avec objets et jetons." },
+            { "fecha": "2026-12-18", "texto": "BeerPong dans la Salle 1, avec trois modes de jeu." },
+            { "fecha": "2026-12-18", "texto": "Drunken Golden Delux au centre du comptoir du Bar : client contre barman, ou contre l'ordinateur si tu joues seul." },
+            { "fecha": "2026-12-18", "texto": "Si tu quittes une partie, tu as 20 secondes pour revenir avant de perdre ta place." }
+          ]
+        },
+        {
           "nombre": "Ouverture",
           "color": "#E8C46A",
           "entradas": [
@@ -332,6 +392,21 @@
       "titulo": "Willkommen im Golden",
       "categorias": [
         {
+          "nombre": "Spiele und Räume",
+          "color": "#C9A0FF",
+          "entradas": [
+            { "fecha": "2026-12-18", "texto": "Neue Räume im zweiten Stock: vier Spielräume, jeder mit eigenem Sprachkanal." },
+            { "fecha": "2026-12-18", "texto": "In jedem Raum wählst du das Spiel am Auswahlpult: Poker, Blackjack, UNO oder Buckshot Roulette." },
+            { "fecha": "2026-12-18", "texto": "Texas Hold'em Poker: Setz dich aufs Sofa, deine Karten siehst nur du." },
+            { "fecha": "2026-12-18", "texto": "Blackjack gegen die Bank: Drück am Tisch auf „Beitreten“, um mitzuspielen." },
+            { "fecha": "2026-12-18", "texto": "UNO-Tisch für bis zu 8 Spieler." },
+            { "fecha": "2026-12-18", "texto": "Buckshot Roulette: ein rundenbasiertes Duell mit Gegenständen und Chips." },
+            { "fecha": "2026-12-18", "texto": "BeerPong in Raum 1, mit drei Spielmodi." },
+            { "fecha": "2026-12-18", "texto": "Drunken Golden Delux in der Mitte der Bartheke: Gast gegen Barkeeper, oder gegen den Computer, wenn du allein spielst." },
+            { "fecha": "2026-12-18", "texto": "Wenn du eine Partie verlässt, hast du 20 Sekunden, um zurückzukommen, bevor du deinen Platz verlierst." }
+          ]
+        },
+        {
           "nombre": "Eröffnung",
           "color": "#E8C46A",
           "entradas": [
@@ -413,6 +488,21 @@
     "ru": {
       "titulo": "Добро пожаловать в Golden",
       "categorias": [
+        {
+          "nombre": "Игры и залы",
+          "color": "#C9A0FF",
+          "entradas": [
+            { "fecha": "2026-12-18", "texto": "Новые залы на втором этаже: четыре игровые комнаты, у каждой свой голосовой канал." },
+            { "fecha": "2026-12-18", "texto": "В каждом зале игру выбирают на селекторе: покер, блэкджек, UNO или Buckshot Roulette." },
+            { "fecha": "2026-12-18", "texto": "Покер Техасский холдем: садись на диван, свои карты видишь только ты." },
+            { "fecha": "2026-12-18", "texto": "Блэкджек против дилера: нажми «Присоединиться» у стола, чтобы играть." },
+            { "fecha": "2026-12-18", "texto": "Стол UNO до 8 игроков." },
+            { "fecha": "2026-12-18", "texto": "Buckshot Roulette: пошаговая дуэль с предметами и фишками." },
+            { "fecha": "2026-12-18", "texto": "BeerPong в Зале 1, три режима игры." },
+            { "fecha": "2026-12-18", "texto": "Drunken Golden Delux в центре барной стойки: клиент против бармена или против компьютера, если играешь один." },
+            { "fecha": "2026-12-18", "texto": "Если ты вышел из партии, у тебя есть 20 секунд, чтобы вернуться, прежде чем потеряешь место." }
+          ]
+        },
         {
           "nombre": "Открытие",
           "color": "#E8C46A",
