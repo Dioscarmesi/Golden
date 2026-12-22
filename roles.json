@@ -1,5 +1,11 @@
 {
   "users": [
+    { "id": "Takataka95", "rank": "Partner", "banner": 2001 },
+    { "id": "Zerøfx_00", "rank": "Partner", "banner": 2001 },
+    { "id": "Sakuroma_", "rank": "Partner", "banner": 2001 },
+    { "id": "Artorias d40b", "rank": "Partner", "banner": 2002 },
+    { "id": "Johann71_kai 4350", "rank": "Partner", "banner": 2002 },
+    { "id": "GhOsTFixer278", "rank": "Partner", "banner": 2003 },
     { "id": "D 3 M 1 TV_VR", "rank": "Partner", "banner": 2030 },
     { "id": "Kiyole Zafiro", "rank": "Partner", "banner": 2030 },
     { "id": "Ciel554_Vr", "rank": "Partner", "banner": 2030 },
@@ -174,7 +180,6 @@
     { "id": "Kaneki_singer", "rank": "Maid", "banner": 0 },
     { "id": "Xmeow_0w", "rank": "Maid", "banner": 0 },
     { "id": "Dinoska", "rank": "VIP", "banner": 2009 },
-    { "id": "Zerøfx_00", "rank": "VIP", "banner": 2009 },
     { "id": "AlyssRusherVR", "rank": "VIP", "banner": 2009 },
     { "id": "Edgargomez1721", "rank": "VIP", "banner": 2009 },
     { "id": "papa_kawaiiVT", "rank": "VIP", "banner": 2006 },

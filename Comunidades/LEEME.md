@@ -4,9 +4,9 @@ En `roles.json`, `banner` 2000+N = `coronas/N.png` (PC 1024²) · `coronas_quest
 
 | banner | N | Corona |
 |---|---|---|
-| 2001 | 1 | The Kings Club |
-| 2002 | 2 | The Kings Club · Jefe de dancer |
-| 2003 | 3 | The Kings Club · Dancer |
+| 2001 | 1 | After Club · Owner (antes The Kings Club, retirado 2026-11-03) |
+| 2002 | 2 | After Club · Staff (antes The Kings Club · Jefe de dancer, retirado 2026-11-03) |
+| 2003 | 3 | After Club · Socio (antes The Kings Club · Dancer, retirado 2026-11-03) |
 | 2004 | 4 | ELIXIR |
 | 2005 | 5 | Alkaelicos Etilicos (antes Los Funables, retirado 2026-12-07) |
 | 2006 | 6 | ChappyVT · VIP (antes Los Funables · Dancer) |

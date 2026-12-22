@@ -1,0 +1,65 @@
+{
+  "comunidad": "After Club",
+  "cards": "golden",
+  "coronas": 5,
+  "anuncios": 0,
+  "cartel": true,
+  "tema": "default",
+  "_leeme": "Hoja Partner de After Club (Sub/020). Coronas: 1 logo (sin usuarios), 2 Owner (2001), 3 Staff (2002), 4 Socio (2003), 5 VIP (sin usuarios). Cartel = logo. Socio = rango Owner Comunidad. Nombres VERIFICADOS en VRChat 2026-12-21.",
+  "users": [
+    {
+      "id": "Takataka95",
+      "rank": "Owner Comunidad",
+      "banner": 2,
+      "card": 0,
+      "phrase": "Owner de After Club",
+      "group": "After Club",
+      "usr": "usr_f8b53e7a-e7c9-401c-9bea-e7e94b1648b9"
+    },
+    {
+      "id": "Zerøfx_00",
+      "rank": "Owner Comunidad",
+      "banner": 2,
+      "card": 0,
+      "phrase": "Owner de After Club",
+      "group": "After Club",
+      "usr": "usr_691d754a-8c9f-46cc-8fd6-51edfa675b49"
+    },
+    {
+      "id": "Sakuroma_",
+      "rank": "Owner Comunidad",
+      "banner": 2,
+      "card": 0,
+      "phrase": "Owner de After Club",
+      "group": "After Club",
+      "usr": "usr_70e529e9-41b4-45e7-ac13-918fdd488855"
+    },
+    {
+      "id": "Artorias d40b",
+      "rank": "Staff Comunidad",
+      "banner": 3,
+      "card": 0,
+      "phrase": "Staff de After Club",
+      "group": "After Club",
+      "usr": "usr_34c0a497-5123-44e2-9574-f4f753dcd40b"
+    },
+    {
+      "id": "Johann71_kai 4350",
+      "rank": "Staff Comunidad",
+      "banner": 3,
+      "card": 0,
+      "phrase": "Staff de After Club",
+      "group": "After Club",
+      "usr": "usr_f90c5fdd-14de-43f9-9cc1-d50757ba4350"
+    },
+    {
+      "id": "GhOsTFixer278",
+      "rank": "Owner Comunidad",
+      "banner": 4,
+      "card": 0,
+      "phrase": "Socio de After Club",
+      "group": "After Club",
+      "usr": "usr_7050ae73-b19b-4255-8020-5518331c150b"
+    }
+  ]
+}
