@@ -3,9 +3,9 @@
   "cards": "golden",
   "coronas": 4,
   "anuncios": 0,
-  "cartel": false,
+  "cartel": true,
   "tema": "default",
-  "_leeme": "Hoja Partner de ChappyVT (Sub/018). Coronas: 1 VIP (2006), 2 Staff (2009), 3 El Patrón (2010, ChappyVT), 4 MichiMañas (2011, RochaJeux). Sin cartel. ChappyVT = Owner Comunidad; RochaJeux = Staff Comunidad. id = texto del enlace de Carmesi, SIN verificar en VRChat (2026-12-18).",
+  "_leeme": "Hoja Partner de ChappyVT (Sub/018). Coronas: 1 VIP (2006, sin uso: los VIP son VIP base de Golden, 1006), 2 Staff (2009) = logo Cowboy Kings, 3 El Patrón (2010, ChappyVT), 4 MichiMañas (2011, RochaJeux). Cartel = logo Cowboy Kings. ChappyVT = Owner Comunidad; RochaJeux = Staff Comunidad. id = texto del enlace de Carmesi, SIN verificar en VRChat (2026-12-18).",
   "users": [
     {
       "id": "ChappyVT",
@@ -64,7 +64,7 @@
     {
       "id": "papa_kawaiiVT",
       "rank": "VIP",
-      "banner": 1,
+      "banner": 0,
       "card": 0,
       "phrase": "VIP de ChappyVT",
       "group": "ChappyVT",
@@ -73,7 +73,7 @@
     {
       "id": "Anthony_vtb",
       "rank": "VIP",
-      "banner": 1,
+      "banner": 0,
       "card": 0,
       "phrase": "VIP de ChappyVT",
       "group": "ChappyVT",
@@ -82,7 +82,7 @@
     {
       "id": "TOSTYGOMEZ4314",
       "rank": "VIP",
-      "banner": 1,
+      "banner": 0,
       "card": 0,
       "phrase": "VIP de ChappyVT",
       "group": "ChappyVT",
@@ -91,7 +91,7 @@
     {
       "id": "Demi-chan",
       "rank": "VIP",
-      "banner": 1,
+      "banner": 0,
       "card": 0,
       "phrase": "VIP de ChappyVT",
       "group": "ChappyVT",
@@ -100,7 +100,7 @@
     {
       "id": "Koulvt",
       "rank": "VIP",
-      "banner": 1,
+      "banner": 0,
       "card": 0,
       "phrase": "VIP de ChappyVT",
       "group": "ChappyVT",
@@ -109,7 +109,7 @@
     {
       "id": "Ruby",
       "rank": "VIP",
-      "banner": 1,
+      "banner": 0,
       "card": 0,
       "phrase": "VIP de ChappyVT",
       "group": "ChappyVT",
@@ -118,7 +118,7 @@
     {
       "id": "୧ღRedwitch_vtღ୨",
       "rank": "VIP",
-      "banner": 1,
+      "banner": 0,
       "card": 0,
       "phrase": "VIP de ChappyVT",
       "group": "ChappyVT",
@@ -127,7 +127,7 @@
     {
       "id": "Rosa Cute",
       "rank": "VIP",
-      "banner": 1,
+      "banner": 0,
       "card": 0,
       "phrase": "VIP de ChappyVT",
       "group": "ChappyVT",

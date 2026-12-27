@@ -9,10 +9,10 @@ En `roles.json`, `banner` 2000+N = `coronas/N.png` (PC 1024²) · `coronas_quest
 | 2003 | 3 | After Club · Socio (antes The Kings Club · Dancer, retirado 2026-11-03) |
 | 2004 | 4 | ELIXIR |
 | 2005 | 5 | Alkaelicos Etilicos (antes Los Funables, retirado 2026-12-07) |
-| 2006 | 6 | ChappyVT · VIP (antes Los Funables · Dancer) |
+| 2006 | 6 | Libre (antes ChappyVT · VIP, sin uso desde 2026-12-26) |
 | 2007 | 7 | Neuronas AFK |
 | 2008 | 8 | YING&ZING |
-| 2009 | 9 | ChappyVT · Staff (antes Black Diamond) |
+| 2009 | 9 | ChappyVT · Staff, logo Cowboy Kings (antes Black Diamond) |
 | 2010 | 10 | ChappyVT · El Patrón (antes Cartel de las Doncellas) |
 | 2011 | 11 | ChappyVT · MichiMañas (antes Doncellas · Maid) |
 | 2012 | 12 | Cartel de las Doncellas · Bartender (RETIRADO 2026-12-07) |
