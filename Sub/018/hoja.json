@@ -1,19 +1,19 @@
 {
-  "comunidad": "ChappyVT",
+  "comunidad": "CowboyKings",
   "cards": "golden",
   "coronas": 4,
   "anuncios": 0,
   "cartel": true,
   "tema": "morado",
-  "_leeme": "Hoja Partner de ChappyVT (Sub/018). Coronas: 1 VIP (2006, sin uso: los VIP son VIP base de Golden, 1006), 2 Staff (2009) = logo Cowboy Kings, 3 El Patrón (2010, ChappyVT), 4 MichiMañas (2011, RochaJeux). Cartel = logo Cowboy Kings. ChappyVT = Owner Comunidad; RochaJeux = Staff Comunidad. id = texto del enlace de Carmesi, SIN verificar en VRChat (2026-12-18).",
+  "_leeme": "Hoja Partner de CowboyKings, antes ChappyVT (Sub/018). Coronas: 1 sin uso, 2 logo Cowboy Kings (2009; Staff y, desde 2027-01-01, también los VIP), 3 El Patrón (2010, ChappyVT), 4 MichiMañas (2011, RochaJeux). Sin el código, los VIP llevan la corona VIP de Golden (1006); al poner el código cambia sola a la del club. Cartel = logo Cowboy Kings. id = texto del enlace de Carmesi, SIN verificar en VRChat.",
   "users": [
     {
       "id": "ChappyVT",
       "rank": "Owner Comunidad",
       "banner": 3,
       "card": 0,
-      "phrase": "El Patrón de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "El Patrón de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_d4bd5649-3826-4759-b3a0-d9ed4489aece"
     },
     {
@@ -21,8 +21,8 @@
       "rank": "Staff Comunidad",
       "banner": 4,
       "card": 0,
-      "phrase": "MichiMañas de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "MichiMañas de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_23167f8f-e01b-4a20-ab6e-15ac3a410cce"
     },
     {
@@ -30,8 +30,8 @@
       "rank": "Staff Comunidad",
       "banner": 2,
       "card": 0,
-      "phrase": "Staff de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "Staff de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_fcbbda11-9d20-4dfd-9ef9-540a6bfb064e"
     },
     {
@@ -39,8 +39,8 @@
       "rank": "Staff Comunidad",
       "banner": 2,
       "card": 0,
-      "phrase": "Staff de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "Staff de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_691d754a-8c9f-46cc-8fd6-51edfa675b49"
     },
     {
@@ -48,8 +48,8 @@
       "rank": "Staff Comunidad",
       "banner": 2,
       "card": 0,
-      "phrase": "Staff de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "Staff de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_6ac54b56-5671-4890-b9d4-13612040eb46"
     },
     {
@@ -57,8 +57,8 @@
       "rank": "Staff Comunidad",
       "banner": 2,
       "card": 0,
-      "phrase": "Staff de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "Staff de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_a851c45b-492f-4d69-942d-a3b3e2ed64b5"
     },
     {
@@ -66,81 +66,144 @@
       "rank": "Staff Comunidad",
       "banner": 2,
       "card": 0,
-      "phrase": "Staff de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "Staff de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_c55a5a6c-49c1-4987-bcb9-e322b1d8ef69"
     },
     {
       "id": "papa_kawaiiVT",
       "rank": "VIP",
-      "banner": 0,
+      "banner": 2,
       "card": 0,
-      "phrase": "VIP de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_2ae339c9-e800-4874-9253-10e4901dc42f"
     },
     {
       "id": "Anthony_vtb",
       "rank": "VIP",
-      "banner": 0,
+      "banner": 2,
       "card": 0,
-      "phrase": "VIP de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_bcfa9ae0-9abf-41f1-9505-6482902c541f"
     },
     {
       "id": "TOSTYGOMEZ4314",
       "rank": "VIP",
-      "banner": 0,
+      "banner": 2,
       "card": 0,
-      "phrase": "VIP de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_c46a6da4-bda6-40a0-b247-e45fab833588"
     },
     {
       "id": "Demi-chan",
       "rank": "VIP",
-      "banner": 0,
+      "banner": 2,
       "card": 0,
-      "phrase": "VIP de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_b2c5f53b-02d0-4c53-8115-e5761d7bddfe"
     },
     {
       "id": "Koulvt",
       "rank": "VIP",
-      "banner": 0,
+      "banner": 2,
       "card": 0,
-      "phrase": "VIP de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_8326e7b8-ccb8-47f8-ab6b-40477ce03649"
     },
     {
       "id": "Ruby",
       "rank": "VIP",
-      "banner": 0,
+      "banner": 2,
       "card": 0,
-      "phrase": "VIP de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_f51b48e8-0829-43f1-a8f4-7cceeccf0958"
     },
     {
       "id": "୧ღRedwitch_vtღ୨",
       "rank": "VIP",
-      "banner": 0,
+      "banner": 2,
       "card": 0,
-      "phrase": "VIP de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_ee8f3ed8-e665-4b0e-8b47-2d20a75fa98a"
     },
     {
       "id": "Rosa Cute",
       "rank": "VIP",
-      "banner": 0,
+      "banner": 2,
       "card": 0,
-      "phrase": "VIP de ChappyVT",
-      "group": "ChappyVT",
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
       "usr": "usr_9c43dcc2-a3f6-4b35-bba8-71b4f6b1805a"
+    },
+    {
+      "id": "RachelChanVt",
+      "rank": "VIP",
+      "banner": 2,
+      "card": 0,
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
+      "usr": "usr_ca9728cb-feef-46eb-b4e5-3de33ca0e9f7"
+    },
+    {
+      "id": "Xaɳԃყx_VR",
+      "rank": "VIP",
+      "banner": 2,
+      "card": 0,
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
+      "usr": "usr_5583ae5b-9b87-40ea-b4e8-82a221209554"
+    },
+    {
+      "id": "ওHanniaStar15ও",
+      "rank": "VIP",
+      "banner": 2,
+      "card": 0,
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
+      "usr": "usr_e78760aa-8fe6-4bf1-9d60-077803c71e5a"
+    },
+    {
+      "id": "El_Zoro",
+      "rank": "VIP",
+      "banner": 2,
+      "card": 0,
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
+      "usr": "usr_56fbd910-7d1a-4be4-9bd8-ee1e0b7532dc"
+    },
+    {
+      "id": "KalisVT",
+      "rank": "VIP",
+      "banner": 2,
+      "card": 0,
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
+      "usr": "usr_6c9a0c3b-858a-4e65-a182-2999c2ccca5a"
+    },
+    {
+      "id": "ninja309",
+      "rank": "VIP",
+      "banner": 2,
+      "card": 0,
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
+      "usr": "usr_6ad9b7f3-f132-4b36-ac44-62c6f8c7c351"
+    },
+    {
+      "id": "MH_Fudo",
+      "rank": "VIP",
+      "banner": 2,
+      "card": 0,
+      "phrase": "VIP de CowboyKings",
+      "group": "CowboyKings",
+      "usr": "usr_3db13143-0141-4899-9797-7e39aeba78bc"
     }
   ]
 }

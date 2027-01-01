@@ -12,9 +12,9 @@ En `roles.json`, `banner` 2000+N = `coronas/N.png` (PC 1024²) · `coronas_quest
 | 2006 | 6 | Libre (antes ChappyVT · VIP, sin uso desde 2026-12-26) |
 | 2007 | 7 | Neuronas AFK |
 | 2008 | 8 | YING&ZING |
-| 2009 | 9 | ChappyVT · Staff, logo Cowboy Kings (antes Black Diamond) |
-| 2010 | 10 | ChappyVT · El Patrón (antes Cartel de las Doncellas) |
-| 2011 | 11 | ChappyVT · MichiMañas (antes Doncellas · Maid) |
+| 2009 | 9 | CowboyKings (antes ChappyVT) · Staff y VIP (antes Black Diamond) |
+| 2010 | 10 | CowboyKings · El Patrón (antes Cartel de las Doncellas) |
+| 2011 | 11 | CowboyKings · MichiMañas (antes Doncellas · Maid) |
 | 2012 | 12 | Cartel de las Doncellas · Bartender (RETIRADO 2026-12-07) |
 | 2013 | 13 | Cinerosa |
 | 2014 | 14 | Bunny Elite |
