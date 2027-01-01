@@ -5,7 +5,7 @@
   "anuncios": 0,
   "cartel": true,
   "tema": "morado",
-  "_leeme": "Hoja Partner de CowboyKings, antes ChappyVT (Sub/018). Coronas: 1 sin uso, 2 logo Cowboy Kings (2009; Staff y, desde 2027-01-01, también los VIP), 3 El Patrón (2010, ChappyVT), 4 MichiMañas (2011, RochaJeux). Sin el código, los VIP llevan la corona VIP de Golden (1006); al poner el código cambia sola a la del club. Cartel = logo Cowboy Kings. id = texto del enlace de Carmesi, SIN verificar en VRChat.",
+  "_leeme": "Hoja Partner de CowboyKings, antes ChappyVT (Sub/018). Coronas al poner el código: 1 VIP, 2 logo Cowboy Kings (Staff), 3 El Patrón (ChappyVT), 4 MichiMañas (RochaJeux). En instancias públicas, sin código: ChappyVT y Staff llevan el logo Cowboy Kings (2009) y los VIP la corona VIP de Golden (1006), que cambia sola a la 1 al poner el código. Cartel = logo Cowboy Kings. id = texto del enlace de Carmesi, SIN verificar en VRChat.",
   "users": [
     {
       "id": "ChappyVT",
@@ -73,7 +73,7 @@
     {
       "id": "papa_kawaiiVT",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -82,7 +82,7 @@
     {
       "id": "Anthony_vtb",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -91,7 +91,7 @@
     {
       "id": "TOSTYGOMEZ4314",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -100,7 +100,7 @@
     {
       "id": "Demi-chan",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -109,7 +109,7 @@
     {
       "id": "Koulvt",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -118,7 +118,7 @@
     {
       "id": "Ruby",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -127,7 +127,7 @@
     {
       "id": "୧ღRedwitch_vtღ୨",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -136,7 +136,7 @@
     {
       "id": "Rosa Cute",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -145,7 +145,7 @@
     {
       "id": "RachelChanVt",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -154,7 +154,7 @@
     {
       "id": "Xaɳԃყx_VR",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -163,7 +163,7 @@
     {
       "id": "ওHanniaStar15ও",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -172,7 +172,7 @@
     {
       "id": "El_Zoro",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -181,7 +181,7 @@
     {
       "id": "KalisVT",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -190,7 +190,7 @@
     {
       "id": "ninja309",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
@@ -199,7 +199,7 @@
     {
       "id": "MH_Fudo",
       "rank": "VIP",
-      "banner": 2,
+      "banner": 1,
       "card": 0,
       "phrase": "VIP de CowboyKings",
       "group": "CowboyKings",
